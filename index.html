@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grid Button Numbers</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .container {
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+      }
+      body {
+        display: flex;
+        justify-content: center;
+        color: aqua;
+        background: #233147;
+        align-items: center;
+        margin-top: 200px;
+        min-height: 100vh;
+      }
+      .btn-box {
+        width: 400px;
+        height: 300px;
+        background: #172033;
+        border-radius: 15px;
+        box-shadow: 0 0 20px white;
+      }
+      .buttons {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        padding: 10px;
+      }
+      button {
+        height: 60px;
+        font-size: 20px;
+        font-weight: bolder;
+        color: blue;
+        border-radius: 10px;
+      }
+      h2 {
+        background-color: rgb(26, 23, 113);
+        text-align: center;
+        font-size: 30px;
+        border-radius: 10px;
+        box-shadow: 0 0 20px white;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Grid Buttons Numbers</h2>
+      <div class="btn-box">
+        <div class="buttons">
+          <button>1</button>
+          <button>2</button>
+          <button>3</button>
+          <button>4</button>
+          <button>5</button>
+          <button>6</button>
+          <button>7</button>
+          <button>8</button>
+          <button>9</button>
+          <button>0</button>
+          <button>#</button>
+          <button>*</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
